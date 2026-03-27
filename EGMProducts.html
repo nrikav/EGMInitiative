@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <style>
+    /* ============================
+   GLOBAL CENTERING + LAYOUT
+   ============================ */
+
+
+    .call-btn {
+  display: center;
+  padding: 12px 24px;
+  background-color: #2e5d3f; /* EGM forest green */
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+  font-weight: 600;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+.call-btn:hover {
+  background-color: #244a32;
+}
+
+.text-link {
+  display: block;
+  margin-top: 8px;
+  color: #1f3b2c;
+  text-decoration: underline;
+  font-size: 0.9em;
+}
+
+
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7f5;
+  color: #2c2c2c;
+  text-align: center; /* centers all text by default */
+}
+
+/* Center all section containers */
+section {
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px;
+}
+
+/* ============================
+   HEADER
+   ============================ */
+header {
+  background-color: #1f3b2c;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: center; /* centers nav + logo */
+  align-items: center;
+  gap: 40px;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* ============================
+   HERO
+   ============================ */
+#hero {
+  background: linear-gradient(to right, #e8f0ea, #f4f7f5);
+  padding: 60px 20px;
+}
+
+#hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+#hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+/* ============================
+   PRODUCT GRID (CENTERED)
+   ============================ */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center; /* centers all product cards */
+  gap: 20px;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 220px;
+  padding: 20px;
+  text-align: center; /* ensures card content is centered */
+}
+
+/* ============================
+   COMMUNITY PHOTOS
+   ============================ */
+.photo-grid {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+  background-color: #1f3b2c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+ /* ============================
+   GLOBAL RESET + BASE
+   ============================ */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #f4f7f5; /* soft forest cream */
+  color: #2c2c2c;
+}
+
+h1, h2, h3 {
+  color: #1f3b2c; /* deep forest green */
+}
+
+button {
+  background-color: #2e5d3f; /* forest green */
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+}
+
+button.secondary {
+  background-color: #f0c04f; /* warm gold accent */
+  color: #1f3b2c;
+}
+
+/* ============================
+   HEADER
+   ============================ */
+header {
+  background-color: #1f3b2c;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 12px;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.cart-icon {
+  background-color: #f0c04f;
+  color: #1f3b2c;
+  padding: 6px 12px;
+  border-radius: 4px;
+}
+
+/* ============================
+   HERO SECTION
+   ============================ */
+#hero {
+  background: linear-gradient(to right, #e8f0ea, #f4f7f5);
+  text-align: center;
+  padding: 60px 20px;
+}
+
+#hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+#hero p {
+  font-size: 1.2em;
+  margin-bottom: 20px;
+}
+
+/* ============================
+   PRODUCT GRID
+   ============================ */
+.product-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+.product-card {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  width: 220px;
+  text-align: center;
+  padding: 20px;
+}
+
+.product-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 6px;
+}
+
+/* ============================
+   COMMUNITY STRIP
+   ============================ */
+.photo-grid {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  padding: 30px 20px;
+}
+
+.photo-grid img {
+  width: 160px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 6px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.15);
+}
+
+/* ============================
+   FOOTER
+   ============================ */
+footer {
+  background-color: #1f3b2c;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 0.9em;
+}
+</style>
+  <header>
+    <div class="logo">EGM CAUSE</div>
+    <nav>
+      <div>
+        <a href="file:///C:/.vis/EGMAboutPage.html">Home</a>
+        <a href="file:///C:/.vis/EGMNonProfit.html">Community Efforts</a>
+        <a href="file:///C:/.vis/EGMNonProfit.html">Environment</a>
+        <a href="file:///C:/.vis/EGMContact.html">Contact</a>
+    </div>
+    </nav>
+    <div class="cart-icon">Cart (0)</div>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero">
+    <h1>Let's contribute to Salem
+    <p>Premium gear. Built by Members.</p>
+    <button>Shop Latest Drop</button>
+    <button class="secondary">Join Community List</button>
+  </section>
+
+  <!-- FEATURED SHOP PREVIEW -->
+  <section id="shop">
+    <h2>This Month's Drop</h2>
+    <div class="product-grid">
+      <!-- PRODUCT CARD PLACEHOLDER -->
+      <article class="product-card">
+        <img src="https://copilot.microsoft.com/th/id/BCO.77433f1c-dbaa-48ee-8d97-b0b913315b8a.png" alt="EGM Merch">
+        <h3>T-shirt</h3>
+        <p>$25</p>
+        <button>View Product</button>
+      </article>
+      <!-- Duplicate product-card as needed -->
+    </div>
+  </section>
+
+  <!-- WHY FANS LOVE IT -->
+  <section id="why">
+    <h2>Why EGM members Love It</h2>
+    <div class="icons-row">
+      <div><h3>Quality</h3><p>Premium fabrics, built to last.</p></div>
+      <div><h3>Limited</h3><p>Small runs, big statements.</p></div>
+      <div><h3>Impact</h3><p>Keep Salem Green.</p></div>
+    </div>
+  </section>
+
+  <!-- COMMUNITY / FAN WALL -->
+  <section id="community">
+    <h2>Join the Contributor Wall</h2>
+    <p>Tag your photos with <strong>#Keepsalemgreen</strong> to be featured.</p>
+    <div class="photo-grid">
+      <img src="images/fan1-placeholder.jpg" alt="Fan photo 1">
+      <img src="images/fan2-placeholder.jpg" alt="Fan photo 2">
+      <img src="images/fan3-placeholder.jpg" alt="Fan photo 3">
+    </div>
+  </section>
+
+  <!-- STORY -->
+  <section id="story">
+    <h2>Our Story</h2>
+    <p>EG Maintenance isn’t just a service — it’s a movement.
+
+We believe every visitor and resident deserves a clean, welcoming Salem. That’s why our crew doesn’t just maintain landscapes — we repair parks, remove litter, and build spaces that bring people together.
+
+Every shirt sold, every service booked, every call answered fuels a shared mission:
+A healthier, greener Salem powered by teamwork.
+
+Whether you're a neighbor, a supporter, or just passing through — when you partner with EGM, you’re part of the crew. Let’s build a city we’re proud to live in and excited to show off.
+
+Join us. Wear the mission. Walk the impact.</p>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact & Support</h2>
+         <a href="tel:5098641322" class="call-btn">Call</a>
+    <a href="mailto:eglandmaintanance@gmail.com" 
+   class="call-btn">Email</a>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© EG - Maintanance. All rights reserved.</p>
+  </footer>
+</body>
+</html>
